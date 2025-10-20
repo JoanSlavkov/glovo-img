@@ -1,0 +1,134 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 30px;
+    background: #F9FAFB;
+    color: #2F313F;
+    display: block; /* normal page flow */
+}
+
+
+h1 {
+    background-color: #32BB78;
+    padding: 15px 25px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 2rem;
+    text-align: center; /* only header is centered */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+
+input,
+button {
+    padding: 12px 15px;
+    margin: 10px 0;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+
+input {
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+input:focus {
+    border-color: #32BB78;
+    outline: none;
+    box-shadow: 0 0 8px rgba(50, 187, 120, 0.3);
+}
+
+
+button {
+    background-color: #32BB78;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #28a065;
+    box-shadow: 0 4px 12px rgba(50, 187, 120, 0.3);
+}
+
+
+.results {
+    margin-top: 25px;
+    width: 100%;
+    max-width: 700px;
+}
+
+
+.url {
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    margin: 5px 0;
+    font-size: 0.95em;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    word-break: break-all;
+}
+
+.url:hover {
+    background: #e3f2fd;
+    border-color: #32BB78;
+}
+
+
+.results div {
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.results img {
+    width: 100px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.results span {
+    font-weight: bold;
+    flex: 1;
+}
+
+
+#excelCopyArea {
+    width: 100%;
+    height: 180px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: none;
+    margin-bottom: 15px;
+    font-family: monospace;
+}
+
+
+@media (max-width: 600px) {
+    .results div {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .results img {
+        margin-bottom: 10px;
+    }
+}
